@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigChange x M&D Care Operations Ltd</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #1e293b; background-color: #f8fafc; }
+        /* Changed section background to a darker grey */
+        .section-bg { background-color: #e5e7eb; border-radius: 1rem; margin-bottom: 2rem; padding: 2.5rem; }
+        .big-change-blue { color: #00A3E0; }
+        .btn-primary { 
+            background-color: #00A3E0; 
+            color: white; 
+            padding: 0.75rem 1.5rem; 
+            border-radius: 0.5rem; 
+            font-weight: 600; 
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-primary:hover { background-color: #0082b3; transform: translateY(-2px); }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 0.75rem; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+        .grid-item { background: white; border-radius: 0.75rem; padding: 1.5rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); display: flex; flex-direction: column; justify-content: center; height: 100%; }
+        
+        /* Video thumbnail styling with play icon */
+        .video-thumbnail-container { position: relative; transition: transform 0.3s ease, box-shadow 0.3s ease; display: block; overflow: hidden; border-radius: 0.75rem; }
+        .video-thumbnail-container:hover { transform: scale(1.02); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .video-thumbnail-container:hover .play-icon { background-color: #00A3E0; }
+        
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(0, 163, 224, 0.9);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Section 1: Banner -->
+    <header class="section-bg flex flex-col md:flex-row justify-between items-center gap-6">
+        <img src="https://cdn.prod.website-files.com/652cf498161daabd6b40ba1b/67ab22b71528288604bc325e_BigChange-Horz_RGB_EnergyBlue.svg" alt="BigChange Logo" class="h-12">
+        <h1 class="text-2xl md:text-3xl font-bold text-center text-slate-800">Partnership Proposal for M&D Care Operations Ltd</h1>
+        <img src="https://www.manddcare.co.uk/images/company/MD_Logo_Large.png" alt="M&D Care Logo" class="h-16">
+    </header>
+
+    <!-- Section 2: Partnership Summary -->
+    <section class="section-bg text-center">
+        <h2 class="text-2xl font-bold mb-4">Partnership Summary</h2>
+        <p class="mb-6 leading-relaxed">
+            Following our detailed consultations, this document serves as a strategic overview of the transition from the current manual limitations of MaintainX to the BigChange integrated ecosystem. By consolidating maintenance scheduling, 24/7 fleet oversight, and statutory compliance into a single platform, M&D Care is positioned to significantly reduce administrative overhead, mitigate compliance risks, and provide complete operational visibility across all sites. This proposal outlines the framework for a high-impact partnership designed to scale with your business while ensuring a robust, auditable trail for ISO and regulatory standards.
+        </p>
+    </section>
+
+    <!-- Section 3: Pain Points & Solutions -->
+    <section class="section-bg">
+        <h2 class="text-2xl font-bold mb-8 text-center">Pain Points & The BigChange Solution</h2>
+        
+        <!-- Column Headers -->
+        <div class="hidden md:grid md:grid-cols-2 gap-8 mb-6">
+            <h3 class="text-xl font-semibold text-red-600 text-center">Current Challenges</h3>
+            <h3 class="text-xl font-semibold text-green-600 text-center">The BigChange Solution</h3>
+        </div>
+
+        <!-- Problem/Solution Grid -->
+        <div class="grid md:grid-cols-2 gap-8 items-stretch">
+            
+            <!-- Pair 1 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Manual Follow-ups</h4>
+                <p class="text-sm">MaintainX requires manual intervention to move jobs through stages, leading to administrative bottlenecks and missed updates.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Automated Workflows</h4>
+                <p class="text-sm">Master flows trigger alerts and move jobs automatically based on completion, reducing office admin by up to 8 hours a week.</p>
+            </div>
+
+            <!-- Pair 2 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Inefficient Routing</h4>
+                <p class="text-sm">Maintenance staff often cross paths (North vs South), increasing fuel costs and reducing the number of jobs completed per day.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Intelligent Routing</h4>
+                <p class="text-sm">Our AI-driven scheduler optimises routes based on live location and skills, aiming for 4 additional jobs per operative per month.</p>
+            </div>
+
+            <!-- Pair 3 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Fragmented Fleet Data</h4>
+                <p class="text-sm">Using separate systems for tracking (Quartix) and driver checks (Blynk) creates data silos and makes incident investigation difficult.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Unified Ecosystem</h4>
+                <p class="text-sm">Consolidate tracking, AI dash cams, job sheets, and compliance checks into one platform for total oversight and safety.</p>
+            </div>
+
+            <!-- Pair 4 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Site Management Black Holes</h4>
+                <p class="text-sm">Site managers feel "left in the dark" after logging jobs. Communication is fragmented with missing photos and critical job info.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Branded Site Portals</h4>
+                <p class="text-sm">Dedicated portals for each site allow managers to log jobs directly and view real-time status updates and automated reports.</p>
+            </div>
+
+            <!-- Pair 5 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Fleet Safety Gaps</h4>
+                <p class="text-sm">Drivers currently bypass vehicle checks on third-party apps, leaving the business exposed to major compliance risks.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Forced Driver Compliance</h4>
+                <p class="text-sm">Operatives must complete mandatory vehicle checks including time and geo-stamped photos before the JobWatch app allows work to begin.</p>
+            </div>
+
+            <!-- Pair 6 -->
+            <div class="grid-item border-l-4 border-red-500 text-center">
+                <h4 class="font-bold mb-2">Disconnected Compliance</h4>
+                <p class="text-sm">Statutory PPM checks aren't easily linked to remedial works, making it difficult to maintain a robust audit trail.</p>
+            </div>
+            <div class="grid-item border-l-4 border-green-500 text-center">
+                <h4 class="font-bold mb-2">Linked Remedial Audit Trails</h4>
+                <p class="text-sm">Automatically trigger remedial jobs from failed PPM checks, creating a clear, linked audit trail that simplifies ISO compliance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Financial and Commercial Proposition -->
+    <section class="section-bg text-center">
+        <h2 class="text-2xl font-bold mb-4">Financial and Commercial Proposition</h2>
+        <p class="mb-6 leading-relaxed">
+            We have developed a bespoke commercial proposition for M&D Care that respects your existing contractual commitments while mitigating the financial impact through a structured, phased financial package.
+        </p>
+        
+        <!-- Breakdown Box -->
+        <div class="grid-item mb-12 p-8 inline-block text-center w-full md:w-3/4 mx-auto">
+            <h3 class="text-xl font-bold mb-6">Breakdown of Quotation</h3>
+            <ul class="space-y-4 text-slate-700 mb-6">
+                <li>Onboarding and Ongoing 24/7 UK based support.</li>
+                <li><strong>6 Office Licenses</strong> for managing the operational requirements such as scheduling and reporting.</li>
+                <li><strong>12 Field Licenses</strong> to view and complete jobs, manage workload, vehicle checks etc.</li>
+                <li><strong>23 Vehicle Trackers</strong>, fitted and old ones removed at no additional cost.</li>
+                <li><strong>23 Dashcams</strong>, including professional installation.</li>
+            </ul>
+            <p class="text-xl font-bold mb-6 big-change-blue">£1809.20 per month</p>
+            <div>
+                <a href="https://landing.bigchange.com/4FLBnFpVre89zNhT5gY" target="_blank" class="btn-primary">View the Order Form</a>
+            </div>
+        </div>
+
+        <!-- Phased Payment Proposal (Consolidated) -->
+        <h3 class="text-xl font-bold mb-4 text-center">Phased Payment Proposal</h3>
+        <p class="mb-8 leading-relaxed">
+            This phased rollout avoids financial duplication by allowing you to onboard with BigChange while managing legacy contract end dates.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch mb-8 text-center">
+            <!-- Phase 1 -->
+            <div class="grid-item border-t-4 border-blue-400">
+                <span class="text-sm font-bold uppercase big-change-blue mb-2">Phase 1: March - May</span>
+                <p class="text-xs font-semibold mb-4 text-slate-500">BigChange implementation and MaintainX phaseout</p>
+                <div class="space-y-2 text-sm">
+                    <div><span>BigChange</span> - <strong>£0</strong></div>
+                    <div><span>MaintainX</span> - <strong>£1100</strong></div>
+                    <div><span>Quartix Tracking</span> - <strong>£218</strong></div>
+                    <div><span>Quartix Dashcams</span> - <strong>£264</strong></div>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="grid-item border-t-4 border-blue-500">
+                <span class="text-sm font-bold uppercase big-change-blue mb-2">Phase 2: June - September</span>
+                <p class="text-xs font-semibold mb-4 text-slate-500">Transition Phase</p>
+                <div class="space-y-2 text-sm">
+                    <div class="text-red-500 font-semibold">MaintainX Ended</div>
+                    <div><span>BigChange Cost</span> - <strong>£1591*</strong></div>
+                    <div><span>Quartix Tracking</span> - <strong>£218</strong></div>
+                    <div><span>Quartix Dashcams</span> - <strong>£264</strong></div>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mt-4 italic">*Reduced to absorb vehicle tracking costs</p>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="grid-item border-t-4 border-blue-600">
+                <span class="text-sm font-bold uppercase big-change-blue mb-2">Phase 3: October Onwards</span>
+                <p class="text-xs font-semibold mb-4 text-slate-500">Full Ecosystem Live</p>
+                <div class="space-y-2 text-sm">
+                    <div class="text-red-500 font-semibold">MaintainX Ended</div>
+                    <div class="text-red-500 font-semibold">Quartix Tracking Ended</div>
+                    <div><span>BigChange Cost</span> - <strong>£1809</strong></div>
+                    <div class="text-orange-500 font-semibold">Quartix Dashcams* - £264</div>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mt-4 italic">*Ends in April 2027</p>
+            </div>
+        </div>
+
+        <p class="leading-relaxed max-w-2xl mx-auto mb-4">
+            While aligning disparate contract end dates is rarely possible, this phased approach ensures a seamless transition that is both cost-effective and operationally efficient.
+        </p>
+    </section>
+
+    <!-- Section 5: Partnership & Support -->
+    <section class="section-bg">
+        <h2 class="text-2xl font-bold mb-6 text-center">Our Commitment to Your Success: UK-Based Partnership</h2>
+        <div class="prose max-w-none mb-10 text-slate-700 text-center">
+            <p class="mb-4">At BigChange, we believe in a partnership, not just a sale. This is why we have a dedicated UK-based support team and host monthly customer success events.</p>
+            <p class="mb-4">Our UK-based customer support is a key differentiator. You will always speak to a BigChange employee in Leeds, with our lines manned 24/7. This means no lengthy waits or call centre delays; our team is there to help your technicians on-site and ensure your business runs smoothly, giving you peace of mind.</p>
+            <p class="mb-6">We host regular, in person, customer success events in our Leeds offices. They offer a unique opportunity to network with other businesses in your industry, gain valuable insights, and collaborate with our team to shape the future of our product roadmap. It's not just a software solution; it's a community dedicated to continuous improvement. See some of the highlights from our events below:</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <a href="https://www.youtube.com/watch?v=BkQMz8lV56o" target="_blank" class="video-thumbnail-container block shadow-md">
+                <img src="https://img.youtube.com/vi/BkQMz8lV56o/maxresdefault.jpg" alt="BigChange Customer Event Highlight 1" class="w-full h-auto">
+                <div class="play-icon">
+                    <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M4.512 1.543a1 1 0 0 1 1.054.141l10 8a1 1 0 0 1 0 1.632l-10 8A1 1 0 0 1 3 18.5V2.5a1 1 0 0 1 1.512-.957z"></path></svg>
+                </div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=VCjylEE96S0&t=1s" target="_blank" class="video-thumbnail-container block shadow-md">
+                <img src="https://img.youtube.com/vi/VCjylEE96S0/maxresdefault.jpg" alt="BigChange Customer Event Highlight 2" class="w-full h-auto">
+                <div class="play-icon">
+                    <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M4.512 1.543a1 1 0 0 1 1.054.141l10 8a1 1 0 0 1 0 1.632l-10 8A1 1 0 0 1 3 18.5V2.5a1 1 0 0 1 1.512-.957z"></path></svg>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Final Contact Section -->
+    <div class="flex justify-center mt-12">
+        <div class="grid-item w-full md:w-96 text-center py-8">
+            <h4 class="font-bold text-xl mb-4">Contact Details</h4>
+            <div class="space-y-2">
+                <p class="text-lg">Arab Ismail</p>
+                <p class="text-lg"><strong>Mobile:</strong> 07495 560046</p>
+                <p class="text-lg"><strong>Email:</strong> arab.ismail@bigchange.com</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
